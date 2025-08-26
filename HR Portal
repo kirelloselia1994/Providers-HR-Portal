@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brain Health USA - HR Providers Portal</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6; }
+        header { background: #1E90FF; color: white; padding: 20px 0; text-align: center; }
+        nav { position: sticky; top: 0; background: #f4f4f4; padding: 10px; display: flex; justify-content: center; gap: 20px; }
+        nav a { text-decoration: none; color: #333; font-weight: bold; }
+        section { padding: 40px 20px; border-bottom: 1px solid #ddd; }
+        h2 { color: #1E90FF; }
+        .embed-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; }
+        .embed-container iframe { position: absolute; top:0; left: 0; width: 100%; height: 100%; border:0; }
+        .quick-links { display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin: 20px 0; }
+        .quick-links a { background: #1E90FF; color: white; padding: 15px 25px; border-radius: 8px; text-decoration: none; text-align: center; flex: 1 1 200px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Brain Health USA - HR Providers Portal</h1>
+    <p>All provider details, performance metrics, supervision schedules, HR policies, and onboarding resources in one place.</p>
+</header>
+
+<nav>
+    <a href="#providers">Providers</a>
+    <a href="#supervision">Supervision</a>
+    <a href="#performance">Performance</a>
+    <a href="#newhires">New Hires</a>
+    <a href="#policies">HR Policies</a>
+    <a href="#training">Training</a>
+    <a href="#onboarding">Onboarding</a>
+</nav>
+
+<section id="providers">
+    <h2>Providers Directory</h2>
+    <p>Live directory of all providers with start dates, specialties, and profiles.</p>
+    <div class="embed-container">
+        <!-- Replace the src below with your live Excel/Google Sheet link -->
+        <iframe src="https://placeholder-link.com/providers" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="supervision">
+    <h2>Supervision</h2>
+    <p>Supervision assignments and schedules.</p>
+    <div class="embed-container">
+        <iframe src="https://placeholder-link.com/supervision" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="performance">
+    <h2>Performance Dashboard</h2>
+    <p>Key performance indicators for providers.</p>
+    <div class="embed-container">
+        <iframe src="https://placeholder-link.com/performance" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="newhires">
+    <h2>New Providers</h2>
+    <p>Monthly provider hires and trends.</p>
+    <div class="embed-container">
+        <iframe src="https://placeholder-link.com/newhires" allowfullscreen></iframe>
+    </div>
+</section>
+
+<section id="policies">
+    <h2>HR Policies</h2>
+    <p>Access to HR policies and compliance documents.</p>
+    <div class="quick-links">
+        <a href="https://placeholder-link.com/hrpolicies">View Policies</a>
+    </div>
+</section>
+
+<section id="training">
+    <h2>Training Materials</h2>
+    <p>Provider training videos, documents, and schedules.</p>
+    <div class="quick-links">
+        <a href="https://placeholder-link.com/training">View Training Materials</a>
+    </div>
+</section>
+
+<section id="onboarding">
+    <h2>Onboarding Materials</h2>
+    <p>Checklist and forms for new providers.</p>
+    <div class="quick-links">
+        <a href="https://placeholder-link.com/onboarding">View Onboarding Documents</a>
+    </div>
+</section>
+
+</body>
+</html>
